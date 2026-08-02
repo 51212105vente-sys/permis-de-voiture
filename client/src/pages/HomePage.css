@@ -1,0 +1,119 @@
+.home-page {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #eff6ff 0%, #f8fafc 50%, #ffffff 100%);
+}
+
+.home-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 42px);
+  padding: 2rem 1rem;
+}
+
+.home-card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 40px rgba(30, 64, 175, 0.12);
+  padding: 3rem 2.5rem;
+  max-width: 640px;
+  width: 100%;
+  text-align: center;
+}
+
+.home-title {
+  font-size: 2.25rem;
+  color: var(--primary-dark);
+  margin-bottom: 0.5rem;
+}
+
+.home-subtitle {
+  color: var(--text-light);
+  margin-bottom: 2rem;
+}
+
+.country-grid,
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.language-grid {
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 400px;
+  margin: 0 auto 1.5rem;
+}
+
+.country-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.25rem 0.75rem;
+  background: var(--bg-alt);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.country-btn:hover {
+  border-color: var(--primary-light);
+  background: #eff6ff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(30, 64, 175, 0.15);
+}
+
+.country-flag {
+  font-size: 2.5rem;
+}
+
+.country-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.language-divider {
+  margin: 1.5rem 0;
+  position: relative;
+}
+
+.language-divider span {
+  background: white;
+  padding: 0 1rem;
+  color: var(--text-light);
+  font-size: 0.85rem;
+  position: relative;
+  z-index: 1;
+}
+
+.language-divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--border);
+}
+
+.home-footer {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .country-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-card {
+    padding: 2rem 1.25rem;
+  }
+}

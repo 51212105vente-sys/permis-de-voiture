@@ -1,0 +1,22 @@
+{
+  "name": "permis-conduire-pour-tous",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site Permis de conduire pour tous - React + Node.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node server/index.js",
+    "dev:client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js",
+    "install:all": "npm install && cd client && npm install"
+  },
+  "dependencies": {
+    "concurrently": "^9.1.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.2",
+    "mongoose": "^9.9.0",
+    "uuid": "^11.1.0"
+  }
+}
