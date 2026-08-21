@@ -16,13 +16,13 @@ export default function HomePage() {
     const config = countryConfig[code];
     sessionStorage.setItem('selectedCountry', code);
     sessionStorage.setItem('selectedLanguage', config.language);
-    navigate('/site');
+    navigate(`/site?lang=${config.language}&country=${code}`);
   }
 
   function selectLanguage(code, language) {
     sessionStorage.setItem('selectedCountry', code);
     sessionStorage.setItem('selectedLanguage', language);
-    navigate('/site');
+    navigate(`/site?lang=${language}&country=${code}`);
   }
 
   return (

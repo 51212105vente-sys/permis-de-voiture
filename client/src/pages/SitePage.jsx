@@ -31,7 +31,9 @@ function SiteContent() {
 
   function changeLanguage(lang) {
     sessionStorage.setItem('selectedLanguage', lang.language);
-    window.location.reload();
+    const currentUrl = new URL(window.location.href);
+    currentUrl.searchParams.set('lang', lang.language);
+    window.location.href = currentUrl.toString();
   }
 
   return (
@@ -81,8 +83,21 @@ export default function SitePage() {
   const [country, setCountry] = useState('FR');
 
   useEffect(() => {
-    const storedCountry = sessionStorage.getItem('selectedCountry');
-    const storedLanguage = sessionStorage.getItem('selectedLanguage');
+    const params = new URLSearchParams(window.location.search);
+    const urlLang = params.get('lang');
+    const urlCountry = params.get('country');
+
+    let storedCountry = sessionStorage.getItem('selectedCountry');
+    let storedLanguage = sessionStorage.getItem('selectedLanguage');
+
+    if (urlLang) {
+      storedLanguage = urlLang;
+      sessionStorage.setItem('selectedLanguage', urlLang);
+    }
+    if (urlCountry) {
+      storedCountry = urlCountry;
+      sessionStorage.setItem('selectedCountry', urlCountry);
+    }
 
     if (!storedCountry || !storedLanguage) {
       navigate('/');
