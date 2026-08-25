@@ -9,13 +9,13 @@ export default function DiffSection() {
         <h2>{t.diffTitle}</h2>
         <div className="photos-row">
           <div className="photo-item">
-            <img src="/client_1.png" alt="Client satisfait 1" className="photo-image" />
+            <img src="/real_client_1.jpg" alt="Client satisfait 1" className="photo-image" />
           </div>
           <div className="photo-item">
-            <img src="/client_2.png" alt="Client satisfait 2" className="photo-image" />
+            <img src="/real_client_2.jpg" alt="Client satisfait 2" className="photo-image" />
           </div>
           <div className="photo-item">
-            <img src="/client_3.png" alt="Client satisfait 3" className="photo-image" />
+            <img src="/real_client_3.jpg" alt="Client satisfait 3" className="photo-image" />
           </div>
         </div>
         <p>{t.diffText}</p>
