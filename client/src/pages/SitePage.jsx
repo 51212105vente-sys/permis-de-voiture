@@ -42,7 +42,9 @@ function SiteContent() {
 
       <header className="site-header">
         <div className="container header-content">
-          <h1 className="brand">{t.brandName}</h1>
+          <div className="brand">
+            <img src="/logo.png" alt={t.brandName} className="brand-logo" />
+          </div>
           <div className="lang-selector-container">
             <button className="lang-selector-btn" onClick={() => setShowLangMenu(!showLangMenu)}>
               <img src={currentLang.flagUrl} alt={currentLang.label} className="lang-flag" width="24" height="16" />
